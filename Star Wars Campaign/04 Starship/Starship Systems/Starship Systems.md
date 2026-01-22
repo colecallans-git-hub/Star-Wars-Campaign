@@ -1,0 +1,13 @@
+### [[⚛️ Power Core]]
+### [[🛡 Shields]]
+### [[🚀 Engines]]
+### [[🔫 Weapons]]
+### [[📡 Sensors]]
+### [[🛠 Auto-Repair Matrix]]
+### [[🧠 Adaptive Subroutines]]
+### [[🫁 Life Support]]
+### [[🌌 Hyperdrive]]
+### [[⚙️ Diagnostics Panel]]
+## [[Starship Systems Grid]]
+
+### [[🛡 Shields System]]

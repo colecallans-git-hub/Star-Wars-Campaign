@@ -1,0 +1,2 @@
+### [[NPCs]]
+### [[Player Characters]]

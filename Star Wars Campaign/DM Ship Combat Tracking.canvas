@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"a16a5d4ca19b6983","type":"file","file":"04 Starship/Starship Systems/Starship Systems Grid/Starship Systems Grid.md","x":-2260,"y":-1520,"width":720,"height":880},
+		{"id":"3a05b5f5039c0768","type":"file","file":"02 Characters/NPCs/GNK PO-OP/GNK's Power Grid/GNK's Power Grid.md","x":-1540,"y":-1520,"width":600,"height":640},
+		{"id":"8bf73585adeccdd0","x":-1540,"y":-880,"width":600,"height":300,"type":"file","file":"04 Starship/04 Starship.md"}
+	],
+	"edges":[]
+}

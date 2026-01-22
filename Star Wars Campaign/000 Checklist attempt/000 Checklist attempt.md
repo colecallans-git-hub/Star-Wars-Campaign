@@ -1,0 +1,4 @@
+
+- [ ] – Normal
+- [ ] – Damaged
+- [ ] – Disabled
